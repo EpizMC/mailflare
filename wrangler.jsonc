@@ -77,14 +77,14 @@
 		},
 	],
 	"ai": { "binding": "AI", "remote": true },
-	"d1_databases": [
-		{
-			"binding": "DB",
-			"database_name": "mailflare",
-			"migrations_dir": "drizzle/migrations",
-		},
-	],
-
+"d1_databases": [
+    {
+        "binding": "DB",
+        "database_name": "mailflare",
+        "database_id": "6f860283-3667-4388-9ea1-97a8e1ec10cd",
+        "migrations_dir": "drizzle/migrations",
+    },
+],
 	"queues": {
 		"producers": [
 			{
